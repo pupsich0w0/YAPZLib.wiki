@@ -7,8 +7,8 @@ SimpleBlockade.name = "Simple Blockade"
 SimpleBlockade.chance = 110 -- actually weight of road story
 SimpleBlockade.minZoneWidth = 8 -- minimal road width
 SimpleBlockade.minZoneHeight = 8 -- minimal road length
-SimpleBlockade.minDays = 5 -- amount of days of apocalupse after which road story starts spawning (can be nil, then story will spawn from first day)
-SimpleBlockade.maxDays = 30 -- amount of days of apocalupse after which road story stop spawning (can be nil, then story will spawn always)
+SimpleBlockade.minDays = 5 -- amount of days of apocalypse after which road story starts spawning (can be nil, then story will spawn from first day)
+SimpleBlockade.maxDays = 30 -- amount of days of apocalypse after which road story stop spawning (can be nil, then story will spawn always)
 
 -- tables type of ISRVSBase also will have self.spawnPoint and self.direction so they can be used too
 
